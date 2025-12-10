@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+</head>
+<body>
+ <section class="bg-section min-vh-100 pb-4">
+
+<nav class="navbar navbar-expand-lg custom-navbar bg-white">
+  <div class="container">
+
+    <div class="d-flex align-items-center gap-2">
+      <div class="logo-circle d-flex align-items-center justify-content-center"> 
+        <i class="fa-solid fa-utensils"></i>
+      </div>
+      <div>
+        <h4 class="mb-0 fw-bold">What's For Dinner</h4>
+        <small class="text-muted">Your daily meal inspiration</small>
+      </div>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <div class="d-flex align-items-center gap-4 right-icons mt-3 mt-lg-0">
+        <i class="fa-solid fa-bookmark nav-icon"></i>
+        <i class="fa-solid fa-clock-rotate-left nav-icon"></i>
+        <i class="fa-solid fa-gear nav-icon"></i>
+
+        <img src="image/avatar-1-CwUcGkzI.jpg" class="profile-img" />
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+     <div class="container my-5 " >
+         <div class="card recipe-card border-0 rounded-5 overflow-auto" id="recCard">
+             <div class="row g-0 rounded-5">
+                 <div class="col-md-12 col-lg-5 position-relative  " id="left-s">
+                     
+<div class="img">                     <img src="image/photo-1546793665-c74683f339c1.avif" class="img-fluid recipe-image  overflow-hidden" alt="Caesar Salad" />
+</div>                     
+                     <div class="rating-badge position-absolute top-0 start-0 m-4 d-flex align-items-center">
+                         <i class="fa-solid fa-star"></i>
+                         <span class="fw-bold me-1">4.4</span> 
+                         <span class="text-muted small">(158 reviews)</span>
+                     </div>
+     
+                     <div class="stats-box d-flex justify-content-around">
+                         <div class="text-center">
+                             <i class="fa-solid fa-clock"></i>
+                             <div class="prep-time-text">Prep Time</div>
+                             <small id="Esmall">11 min</small>
+                         </div>
+                         <div class="text-center border-start border-end px-3">
+                             <i class="fa-solid fa-fire"></i>
+                             <div class="cook-time-text">Cook Time</div>
+                             <small>0 min</small>
+                         </div>
+                         <div class="text-center">
+                             <i class="fa-solid fa-users"></i>
+                             <div class="servings-text">Servings</div>
+                             <small>2 people</small>
+                         </div>
+                     </div>
+                 </div>
+     
+                 <div class="col-md-12 col-lg-7 p-3 right-side overflow-auto">
+                     
+                     <div class="d-flex justify-content-between align-items-center mb-3 top-controls">
+                         
+                         <div class="d-flex align-items-center">
+                             <span class="badge category-badge-easy me-2">Easy</span>
+                             <span class="badge color-ex category-badge-mediterranean">Mediterranean</span>
+                         </div>
+     
+                         <div class="d-flex align-items-center gap-2 action-buttons ">
+                             <button class="btn btn-sm action-btn me-2 color-btn"><i class="fa-solid fa-bookmark "></i></button>
+                             <button class="btn btn-sm action-btn color-btn"><i class="fa-solid fa-share-nodes "></i></button>
+                         </div>
+                     </div> 
+                     
+                     <h2 class="recipe-title fw-bold">Caesar Salad</h2>
+                     <p class="text-muted recipe-description">Classic salad with crispy romaine and creamy dressing</p>
+     
+<div class="recipe-container">
+    <ul class="nav nav-tabs recipe-tabs justify-content-between d-flex" id="recipeTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link tab-item" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients" type="button" role="tab" aria-controls="ingredients" aria-selected="false">
+                <i class="fa-solid fa-list me-1"></i> Ingredients
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link tab-item" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions" type="button" role="tab" aria-controls="instructions" aria-selected="false">
+                <i class="fa-solid fa-book-open me-1"></i> Instructions
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link tab-item" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition" type="button" role="role" aria-controls="nutrition" aria-selected="false">
+                <i class="fa-solid fa-chart-pie me-1"></i> Nutrition
+            </button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link tab-item active" id="tips-tab" data-bs-toggle="tab" data-bs-target="#tips" type="button" role="role" aria-controls="tips" aria-selected="true">
+                <i class="fa-solid fa-lightbulb me-1"></i> Chef's Tips
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content recipe-content-box mt-4" id="recipeTabsContent">
+
+        <div class="tab-pane fade" id="ingredients" role="tabpanel" aria-labelledby="ingredients-tab">
+            <div class="ingredients-list">
+                <div class="ingredient-item"><span class="ingredient-number">1</span><p>large romaine lettuce</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">2</span><p>1/2 cup Caesar dressing</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">3</span><p>1/2 cup parmesan cheese, shaved</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">4</span><p>1 cup croutons</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">5</span><p>2 anchovy fillets (optional)</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">6</span><p>Lemon wedges</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">7</span><p>Black pepper</p></div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="instructions" role="tabpanel" aria-labelledby="instructions-tab">
+            <div class="instruction-steps-scrollable">
+                <div class="ingredient-item"><span class="ingredient-number">1</span><p>Wash and dry romaine lettuce thoroughly. Tear into bite-sized pieces.</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">2</span><p>Place lettuce in a large salad bowl.</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">3</span><p>Add Caesar dressing and toss until evenly coated.</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">4</span><p>Add croutons and half the parmesan cheese. Toss gently.</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">5</span><p>Top with remaining parmesan shavings and anchovies if using.</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">6</span><p>Squeeze fresh lemon wedges over the top.</p></div>
+                <div class="ingredient-item"><span class="ingredient-number">7</span><p>Serve immediately and enjoy with fresh black pepper.</p></div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="nutrition" role="tabpanel" aria-labelledby="nutrition-tab">
+            <div class="nutrition-grid">
+                
+                <div class="nutrition-item">
+                    <div class="nutrition-icon-label icon-calories"><i class="fa-solid fa-fire"></i></div>
+                    <p class="label">Calories</p>
+                    <p class="value">320<span class="unit">kcal</span></p>
+                </div>
+                <div class="nutrition-item">
+                    <div class="nutrition-icon-label icon-protein"><i class="fa-solid fa-dumbbell"></i></div>
+                    <p class="label">Protein</p>
+                    <p class="value">12<span class="unit">g</span></p>
+                </div>
+                <div class="nutrition-item">
+                    <div class="nutrition-icon-label icon-carbs"><i class="fa-solid fa-wheat-awn"></i></div>
+                    <p class="label">Carbohydrates</p>
+                    <p class="value">18<span class="unit">g</span></p>
+                </div>
+                <div class="nutrition-item">
+                    <div class="nutrition-icon-label icon-fat"><i class="fa-solid fa-droplet"></i></div>
+                    <p class="label">Fat</p>
+                    <p class="value">22<span class="unit">g</span></p>
+                </div>
+                <div class="nutrition-item">
+                    <div class="nutrition-icon-label icon-fiber"><i class="fa-solid fa-leaf"></i></div>
+                    <p class="label">Fiber</p>
+                    <p class="value">3<span class="unit">g</span></p>
+                </div>
+                <div class="nutrition-item">
+                    <div class="nutrition-icon-label icon-sodium"><i class="fa-solid fa-cube"></i></div>
+                    <p class="label">Sodium</p>
+                    <p class="value">680<span class="unit">mg</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade show active" id="tips" role="tabpanel" aria-labelledby="tips-tab">
+            <div class="tip-list">
+                <div class="tip-item-card">
+                    <i class="fa-solid fa-circle-check tip-icon"></i>
+                    <p>Use cold, crisp lettuce for best texture</p>
+                </div>
+                <div class="tip-item-card">
+                    <i class="fa-solid fa-circle-check tip-icon"></i>
+                    <p>Make homemade croutons for better flavor</p>
+                </div>
+                <div class="tip-item-card">
+                    <i class="fa-solid fa-circle-check tip-icon"></i>
+                    <p>Add grilled chicken for a complete meal</p>
+                </div>
+                <div class="tip-item-card">
+                    <i class="fa-solid fa-circle-check tip-icon"></i>
+                    <p>Don't dress salad until ready to serve</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <hr>
+    
+                     <div class=" mt-5">
+<button type="button" onclick=" GetImg()" id="new-recipe-btn" class="btn try-another-btn"> <i class="fa-solid fa-arrows-rotate"></i>  Try Another Recipe
+                         </button>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </div>
+     </div>
+ </section>   
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
